@@ -1,0 +1,19 @@
+created: 20261127120000000
+modified: 20261127120000000
+rdt.hub-category: tools
+rdt.hub-category-name: Tools
+rdt.plugin-key: graphviz
+rdt.plugin-name: graphviz
+rdt.plugin-subtitle: Graphviz graphs, rendered offline
+rdt.order: 1
+rdt.section: Overview
+title: $:/plugins/rimir/graphviz/doc/overview
+type: text/vnd.tiddlywiki
+
+The plugin renders Graphviz (DOT) source as SVG in the browser. It registers the content type `text/vnd.graphviz`, so the same source works three ways:
+
+# A tiddler of type `text/vnd.graphviz` shows its graph.
+# `{{Graph}}` transcludes it, as a block or inline (in a list item the graph sits in the line).
+# A `$$$text/vnd.graphviz` … `$$$` block puts a graph inside a wikitext note.
+
+With the outline plugin, graphs are a block type: insert or turn into one from the block menu (Alt-Enter), and add one to a list item ("Add to this item"), which creates a graph tiddler and transcludes it.

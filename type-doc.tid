@@ -1,0 +1,4 @@
+title: $:/language/Docs/Types/text/vnd.graphviz
+description: Graphviz graph (DOT)
+name: text/vnd.graphviz
+group: Text

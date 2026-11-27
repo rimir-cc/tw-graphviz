@@ -1,0 +1,29 @@
+title: $:/plugins/rimir/graphviz/styles
+tags: $:/tags/Stylesheet
+
+\rules only filteredtranscludeinline transcludeinline macrodef macrocallinline
+
+div.rr-gv {
+	margin: 0.5em 0;
+	overflow-x: auto;
+}
+
+span.rr-gv {
+	display: inline-block;
+	vertical-align: middle;
+}
+
+.rr-gv svg {
+	max-width: 100%;
+	height: auto;
+}
+
+.rr-gv-error {
+	padding: 0.2em 0.5em;
+	border-left: 3px solid <<colour alert-highlight>>;
+	color: <<colour alert-foreground>>;
+	background: <<colour alert-background>>;
+	font-family: monospace;
+	font-size: 0.85em;
+	white-space: pre-wrap;
+}

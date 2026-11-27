@@ -1,0 +1,17 @@
+created: 20261127120000000
+modified: 20261127120000000
+rdt.hub-category: tools
+rdt.hub-category-name: Tools
+rdt.plugin-key: graphviz
+rdt.plugin-name: graphviz
+rdt.plugin-subtitle: Graphviz graphs, rendered offline
+rdt.order: 2
+rdt.section: Architecture
+title: $:/plugins/rimir/graphviz/doc/architecture
+type: text/vnd.tiddlywiki
+
+* `graphviz-parser.js` (parser for `text/vnd.graphviz`): the text becomes one `graphviz` widget, with `inline="yes"` when parsed as inline.
+* `graphviz-widget.js`: a `div` or `span` with class `rr-gv`. In the browser it loads `lib/viz-global.js` on first use (one viz.js instance per page) and puts `renderSVGElement(text)` into the element; an exception becomes an `rr-gv-error` box with the message. It re-renders when its text changes. Without a browser it renders the source as `<pre><code>`.
+* `graphviz-startup.js`: `.dot` and `.gv` files load and save as the type.
+* `outline/block-type.json`: the outline block type (`behaviour: typed`, contexts `block item`, `inline: transclude`).
+* `$:/language/Docs/Types/text/vnd.graphviz`: the type in the editor's type list.

@@ -1,0 +1,6 @@
+title: $:/plugins/rimir/graphviz/settings
+type: text/vnd.tiddlywiki
+
+! Settings
+
+The graphviz plugin has no settings. Graph attributes (layout engine, colours, fonts) go into the DOT source itself, for example `graph [rankdir=LR]`.

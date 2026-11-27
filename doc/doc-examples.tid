@@ -1,0 +1,33 @@
+created: 20261127120000000
+modified: 20261127120000000
+rdt.hub-category: tools
+rdt.hub-category-name: Tools
+rdt.plugin-key: graphviz
+rdt.plugin-name: graphviz
+rdt.plugin-subtitle: Graphviz graphs, rendered offline
+rdt.order: 3
+rdt.section: Examples
+title: $:/plugins/rimir/graphviz/doc/examples
+type: text/vnd.tiddlywiki
+
+A typed block:
+
+<pre>
+$$$text/vnd.graphviz
+digraph {
+  rankdir=LR
+  idea -> draft -> review -> done
+  review -> draft [label="changes"]
+}
+$$$
+</pre>
+
+$$$text/vnd.graphviz
+digraph {
+  rankdir=LR
+  idea -> draft -> review -> done
+  review -> draft [label="changes"]
+}
+$$$
+
+A graph tiddler in a list item: `* Release flow {{Release flow (graphviz)}}`.

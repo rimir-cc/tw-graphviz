@@ -1,0 +1,16 @@
+[
+    {
+        "title": "$:/plugins/rimir/graphviz/outline/block-type",
+        "tags": "$:/tags/rimir/outline/BlockType",
+        "list-after": "$:/plugins/rimir/outline/blocktypes/code",
+        "name": "graphviz",
+        "caption": "Graphviz graph",
+        "badge": "graphviz",
+        "behaviour": "typed",
+        "content-type": "text/vnd.graphviz",
+        "contexts": "block item",
+        "inline": "transclude",
+        "starter": "digraph {\n  a -> b\n}",
+        "text": "Outline block type (rimir/outline): Graphviz graphs as $$$text/vnd.graphviz blocks, and in list items as a transcluded tiddler of the type. Plain data, harmless without outline."
+    }
+]

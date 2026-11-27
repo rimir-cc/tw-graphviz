@@ -1,0 +1,5 @@
+title: $:/plugins/rimir/graphviz/changelog
+type: text/vnd.tiddlywiki
+
+|!Version |!Date |!Changes |
+|0.0.1 |2026-11-27 |First version: content type `text/vnd.graphviz` (tiddlers, `{{…}}` block and inline, `$$$` blocks), bundled viz.js 3.31.0, `.dot`/`.gv` files, outline block type. |
