@@ -46,4 +46,16 @@ describe("graphviz", function() {
 		expect($tw.config.fileExtensionInfo[".dot"].type).toBe("text/vnd.graphviz");
 		expect($tw.config.fileExtensionInfo[".gv"].type).toBe("text/vnd.graphviz");
 	});
+
+	it("ships a docs link and examples for the outline editor", function() {
+		var t = require("$:/plugins/rimir/outline/block-types.js").getBlockType($tw.wiki, "graphviz");
+		expect(t.docs).toBe("https://graphviz.org/documentation/");
+		var examples = $tw.wiki.filterTiddlers("[all[shadows+tiddlers]tag[$:/tags/rimir/outline/Snippet]field:for[graphviz]]");
+		expect(examples.length).toBe(6);
+		examples.forEach(function(title) {
+			var tiddler = $tw.wiki.getTiddler(title);
+			expect(tiddler.fields.caption).toBeTruthy();
+			expect(tiddler.fields.text).toBeTruthy();
+		});
+	});
 });

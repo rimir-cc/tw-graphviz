@@ -3,7 +3,7 @@
     "description": "Graphviz diagrams: tiddlers and $$$ blocks of type text/vnd.graphviz, rendered offline",
     "name": "graphviz",
     "author": "rimir",
-    "version": "0.0.1",
+    "version": "0.0.2",
     "core-version": ">=5.3.0",
     "plugin-type": "plugin",
     "soft-dependents": [

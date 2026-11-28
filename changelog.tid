@@ -2,4 +2,5 @@ title: $:/plugins/rimir/graphviz/changelog
 type: text/vnd.tiddlywiki
 
 |!Version |!Date |!Changes |
+|0.0.2 |2026-11-27 |6 examples and a docs link (https://graphviz.org/documentation/) for outline's diagram editor. |
 |0.0.1 |2026-11-27 |First version: content type `text/vnd.graphviz` (tiddlers, `{{…}}` block and inline, `$$$` blocks), bundled viz.js 3.31.0, `.dot`/`.gv` files, outline block type. |

@@ -11,6 +11,7 @@
         "contexts": "block item",
         "inline": "transclude",
         "starter": "digraph {\n  a -> b\n}",
-        "text": "Outline block type (rimir/outline): Graphviz graphs as $$$text/vnd.graphviz blocks, and in list items as a transcluded tiddler of the type. Plain data, harmless without outline."
+        "text": "Outline block type (rimir/outline): Graphviz graphs as $$$text/vnd.graphviz blocks, and in list items as a transcluded tiddler of the type. Plain data, harmless without outline.",
+        "docs": "https://graphviz.org/documentation/"
     }
 ]

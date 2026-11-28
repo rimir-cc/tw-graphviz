@@ -15,6 +15,7 @@ digraph {
 $$$
 </pre>
 * ''Outline'' — with [[rimir/outline|$:/plugins/rimir/outline]], "Graphviz graph" is in the block menu (Insert, Turn into), and on a list item under "Add to this item": it creates a graph tiddler and transcludes it.
+* ''Examples and docs'' — with outline, the code field offers 6 examples (left-to-right flow, clusters, record nodes, undirected graph, colours and shapes, ranks side by side) and a link to the Graphviz documentation. More are added as tiddlers tagged `$:/tags/rimir/outline/Snippet` with `for: graphviz`.
 * ''Files'' — `.dot` and `.gv` files are tiddlers of the type.
 * ''Errors'' — invalid DOT shows Graphviz's message instead of the graph.
 

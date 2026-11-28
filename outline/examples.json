@@ -1,0 +1,44 @@
+[
+    {
+        "title": "$:/plugins/rimir/graphviz/outline/examples/flow-lr",
+        "tags": "$:/tags/rimir/outline/Snippet",
+        "for": "graphviz",
+        "caption": "Flow, left to right",
+        "text": "digraph {\n  rankdir=LR\n  node [shape=box, style=rounded]\n  idea -> draft -> review -> done\n  review -> draft [label=\"changes\", style=dashed]\n}"
+    },
+    {
+        "title": "$:/plugins/rimir/graphviz/outline/examples/clusters",
+        "tags": "$:/tags/rimir/outline/Snippet",
+        "for": "graphviz",
+        "caption": "Clusters (subgraphs)",
+        "text": "digraph {\n  compound=true\n  subgraph cluster_frontend {\n    label=\"Frontend\"\n    ui; router\n  }\n  subgraph cluster_backend {\n    label=\"Backend\"\n    api; db [shape=cylinder]\n  }\n  ui -> router -> api -> db\n}"
+    },
+    {
+        "title": "$:/plugins/rimir/graphviz/outline/examples/records",
+        "tags": "$:/tags/rimir/outline/Snippet",
+        "for": "graphviz",
+        "caption": "Record nodes (fields)",
+        "text": "digraph {\n  node [shape=record]\n  user [label=\"{User|id: int\\l|name: string\\l}\"]\n  order [label=\"{Order|id: int\\l|user_id: int\\l}\"]\n  order -> user [label=\"belongs to\"]\n}"
+    },
+    {
+        "title": "$:/plugins/rimir/graphviz/outline/examples/undirected",
+        "tags": "$:/tags/rimir/outline/Snippet",
+        "for": "graphviz",
+        "caption": "Undirected graph",
+        "text": "graph {\n  layout=neato\n  a -- b -- c -- a\n  c -- d\n  d -- e\n}"
+    },
+    {
+        "title": "$:/plugins/rimir/graphviz/outline/examples/styles",
+        "tags": "$:/tags/rimir/outline/Snippet",
+        "for": "graphviz",
+        "caption": "Colours and shapes",
+        "text": "digraph {\n  node [style=filled, fontname=\"Helvetica\"]\n  start [shape=circle, fillcolor=palegreen]\n  check [shape=diamond, fillcolor=lightyellow, label=\"ok?\"]\n  fix [shape=box, fillcolor=mistyrose]\n  end [shape=doublecircle, fillcolor=lightblue]\n  start -> check\n  check -> end [label=\"yes\", color=darkgreen]\n  check -> fix [label=\"no\", color=red]\n  fix -> check\n}"
+    },
+    {
+        "title": "$:/plugins/rimir/graphviz/outline/examples/same-rank",
+        "tags": "$:/tags/rimir/outline/Snippet",
+        "for": "graphviz",
+        "caption": "Nodes side by side (rank=same)",
+        "text": "digraph {\n  rankdir=TB\n  ceo -> {cto cfo coo}\n  {rank=same; cto; cfo; coo}\n  cto -> dev\n  cfo -> finance\n}"
+    }
+]
